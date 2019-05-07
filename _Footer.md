@@ -1,1 +1,1 @@
-Developers please push your trading smart contract to this node here and sign in as buy, sell or close credentials 
+Developers please push your trading smart contract to this node here and sign in as buy, sell or liquidity pool transaction credentials 
