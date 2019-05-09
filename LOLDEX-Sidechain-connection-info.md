@@ -1,4 +1,5 @@
 LOLDex sidechain live tether connection to Ethereum Mainnet details to safeguard transactions authenticity
+* If there is a centralized exchange liquidity trade will require authentication of centralized wallet to prove KYC i.e. BNB
 
 Contract ID 0x077e7a976c4C95D2CC32bbcd489F35321364593b
 Wallet ID https://etherscan.io/address/0x476e155a76fdf7eb569bdf5b4c93f11fb6a418d0
